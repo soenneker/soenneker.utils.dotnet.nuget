@@ -49,7 +49,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Utils.Dotnet" Version="11.0.2731" />
+        <PackageReference Include="Soenneker.Utils.Dotnet" Version="11.0.2733" />
     </ItemGroup>
 
     <ItemGroup>
