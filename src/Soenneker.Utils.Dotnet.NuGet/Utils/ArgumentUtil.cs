@@ -12,7 +12,7 @@ internal static class ArgumentUtil
     {
         ArgumentException.ThrowIfNullOrWhiteSpace(packagePath);
 
-        using var psb = new PooledStringBuilder();
+        using var psb = new PooledStringBuilder(stackalloc char[256]);
 
         psb.Append('"');
         psb.Append(packagePath);
@@ -82,7 +82,7 @@ internal static class ArgumentUtil
         if (interactive && nonInteractive)
             throw new ArgumentException("interactive and nonInteractive cannot both be true.");
 
-        using var psb = new PooledStringBuilder();
+        using var psb = new PooledStringBuilder(stackalloc char[256]);
 
         psb.Append('"');
         psb.Append(packageName);
