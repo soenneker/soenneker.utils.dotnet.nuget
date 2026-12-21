@@ -24,7 +24,7 @@ public sealed class DotnetNuGetUtil : IDotnetNuGetUtil
     {
         try
         {
-            string arguments = "nuget push " + ArgumentUtil.Push(packagePath, apiKey, source, disableBuffering, noSymbols, noServiceEndpoint,
+            string arguments = ArgumentUtil.Push(packagePath, apiKey, source, disableBuffering, noSymbols, noServiceEndpoint,
                 skipDuplicate, timeout, symbolSource, symbolApiKey, verbosity);
 
             await _dotnetUtil.Execute(arguments, cancellationToken)
@@ -48,7 +48,7 @@ public sealed class DotnetNuGetUtil : IDotnetNuGetUtil
     {
         try
         {
-            string arguments = "nuget delete " + ArgumentUtil.Delete(packageName, packageVersion, apiKey, source, noServiceEndpoint,
+            string arguments = ArgumentUtil.Delete(packageName, packageVersion, apiKey, source, noServiceEndpoint,
                 forceEnglishOutput, interactive, nonInteractive);
 
             await _dotnetUtil.Execute(arguments, cancellationToken)

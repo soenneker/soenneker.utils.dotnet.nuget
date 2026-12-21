@@ -14,7 +14,7 @@ internal static class ArgumentUtil
 
         using var psb = new PooledStringBuilder(stackalloc char[256]);
 
-        psb.Append('"');
+        psb.Append("nuget push \"");
         psb.Append(packagePath);
         psb.Append('"');
 
@@ -84,7 +84,7 @@ internal static class ArgumentUtil
 
         using var psb = new PooledStringBuilder(stackalloc char[256]);
 
-        psb.Append('"');
+        psb.Append("nuget delete \"");
         psb.Append(packageName);
         psb.Append('"');
         psb.Append(' ');
